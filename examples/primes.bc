@@ -1,0 +1,72 @@
+int c ;
+int x ;
+int d ;
+int i ;
+int j ;
+int p ;
+int n ;
+int s ;
+int f ;
+
+void putch ( ) {
+  asm ( 58 98 209 ) ;
+  asm ( 211 129 ) ;
+}
+
+void printnum ( ) {
+  f = 0 ;
+  d = 0 ;
+  while ( x >= 100 ) {
+    x = x - 100 ;
+    d = d + 1 ;
+  }
+  if ( d ) {
+    c = d + 48 ;
+    putch ( ) ;
+    f = 1 ;
+  }
+  d = 0 ;
+  while ( x >= 10 ) {
+    x = x - 10 ;
+    d = d + 1 ;
+  }
+  if ( d + f ) {
+    c = d + 48 ;
+    putch ( ) ;
+  }
+  c = x + 48 ;
+  putch ( ) ;
+}
+
+void main ( ) {
+  s = 57344 ;
+  n = 100 ;
+  i = 2 ;
+  while ( i < n ) {
+    * ( s + i + i ) = 1 ;
+    i = i + 1 ;
+  }
+  p = 2 ;
+  while ( p * p < n ) {
+    if ( * ( s + p + p ) ) {
+      j = p + p ;
+      while ( j < n ) {
+        * ( s + j + j ) = 0 ;
+        j = j + p ;
+      }
+    }
+    p = p + 1 ;
+  }
+  i = 2 ;
+  while ( i < n ) {
+    if ( * ( s + i + i ) ) {
+      x = i ;
+      printnum ( ) ;
+      c = 32 ;
+      putch ( ) ;
+    }
+    i = i + 1 ;
+  }
+  c = 10 ;
+  putch ( ) ;
+}
